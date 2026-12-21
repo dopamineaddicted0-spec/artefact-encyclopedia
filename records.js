@@ -2,7 +2,10 @@ window.ARTEFACTS = [
   {
     name: "Aximuth", id: "DK-0764", grade: "B+", threat: "C", rarity: 4, control: "Mudah Dikendalikan", secrecy: "Sedang", owner: "Vaughn Blackwood", completion: 45, type: "Navigasi", symbol: "✧", tone: "gold",
     description: "Kompas saku hitam-emas dengan jarum yang menunjuk pada keinginan terdalam pemakainya, bukan arah mata angin.",
-    abilities: ["Menunjukkan arah menuju sesuatu yang paling diinginkan pengguna.", "Memilih jalur dengan risiko keseluruhan paling rendah yang tersedia."],
+    abilities: [
+  "Menerjemahkan keinginan terdalam pengguna, termasuk keinginan abstrak, menjadi tujuan atau arah nyata yang dapat dituju.",
+  "Memilih jalur dengan risiko keseluruhan paling rendah yang tersedia."
+],
     physical: "Kompas saku bundar berdiameter 5–6 cm, bercasing logam hitam dengan garis tepi emas. Jarum tunggalnya bergerak di atas permukaan tanpa penanda arah. Sebuah bintang bersudut enam dengan permata merah menghiasi penutupnya; rantainya sepanjang 20–25 cm.",
     weakness: "Hanya merespons keinginan yang paling menentukan arah hidup pengguna, bukan dorongan sesaat. Keinginan abstrak dapat diterjemahkan menjadi tujuan nyata selama memiliki kemungkinan untuk diwujudkan. Tidak dapat menunjukkan jarak atau identitas tujuan secara langsung, maupun mengembalikan hal yang mustahil terjadi. Penggunaan berlebihan mengikis kemampuan pengguna menentukan keinginannya sendiri.",
     activation: "Buka penutup dan pusatkan pikiran pada keinginan yang ingin dicapai. Ikatan awal dilakukan dengan darah pengguna saat bulan purnama.",
