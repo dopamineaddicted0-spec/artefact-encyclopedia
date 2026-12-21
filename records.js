@@ -1,25 +1,112 @@
 window.ARTEFACTS = [
-  {
-    name: "Aximuth", id: "DK-0764", grade: "B+", threat: "C", rarity: 4, control: "Mudah Dikendalikan", secrecy: "Sedang", owner: "Vaughn Blackwood", completion: 45, type: "Navigasi", symbol: "✧", tone: "gold",
-    description: "Kompas saku hitam-emas dengan jarum yang menunjuk pada keinginan terdalam pemakainya, bukan arah mata angin.",
-    abilities: [
-  "Menerjemahkan keinginan terdalam pengguna, termasuk keinginan abstrak, menjadi tujuan atau arah nyata yang dapat dituju.",
-  "Memilih jalur dengan risiko keseluruhan paling rendah yang tersedia."
-],
-    physical: "Kompas saku bundar berdiameter 5–6 cm, bercasing logam hitam dengan garis tepi emas. Jarum tunggalnya bergerak di atas permukaan tanpa penanda arah. Sebuah bintang bersudut enam dengan permata merah menghiasi penutupnya; rantainya sepanjang 20–25 cm.",
-    weakness: "Hanya merespons keinginan yang paling menentukan arah hidup pengguna, bukan dorongan sesaat. Keinginan abstrak dapat diterjemahkan menjadi tujuan nyata selama memiliki kemungkinan untuk diwujudkan. Tidak dapat menunjukkan jarak atau identitas tujuan secara langsung, maupun mengembalikan hal yang mustahil terjadi. Penggunaan berlebihan mengikis kemampuan pengguna menentukan keinginannya sendiri.",
-    activation: "Buka penutup dan pusatkan pikiran pada keinginan yang ingin dicapai. Ikatan awal dilakukan dengan darah pengguna saat bulan purnama.",
-    compatibility: "Rentan terhadap manipulasi emosi, ingatan, jiwa, magnet kuat, serta distorsi ruang.",
-    legal: "Tidak terdaftar dan tidak diklaim otoritas mana pun.", market: "Bernilai tinggi, tetapi tidak diperjualbelikan terbuka. Keberhasilan Vaughn di Poison Starlight turut menaikkan harga peta laut kuno dan jasa pemandu.",
-    research: "Profesor Aldren Voss meyakini kompas membaca keinginan hati: “Kompas tidak pernah menunjukkan jalan yang salah. Manusialah yang terlalu sering berbohong kepada dirinya sendiri.” Penilai Blackwood menduga ia membaca pola keputusan bawah sadar; seorang mantan juru mudi merasa jarum itu bukan menunjuk, melainkan menarik.",
-    history: [
-      {date:"± 1.100–1.500 TE", place:"Pesisir Navor ke utara", title:"Saudagar yang mengikuti jarum", text:"Pemilik tertua yang dapat dikaitkan dengan Aximuth menghabiskan hidup berkelana mengikuti jarum. Catatan bea pelabuhan, karavan, dan cerita dusun saling bertentangan tentang akhir perjalanannya."},
-      {date:"± 1.740–1.770 TE", place:"Niverra dan Avrence", title:"Di tangan The Collector", text:"Aximuth digunakan untuk menembus wilayah berbahaya. Tiga pencurian berakhir dengan kompas kembali ke kota asal, meski kesaksian tentang caranya berbeda."},
-      {date:"± 1.771 TE", place:"Elvador atau sebuah kapal", title:"Perpindahan ke Vaughn", text:"The Collector menyerahkannya kepada Vaughn Blackwood sebagai pelunasan utang. Sumber menyatakan transaksi terjadi tanpa kematian pemilik lama, anomali yang belum terjelaskan."},
-      {date:"± 1.772–1.778 TE", place:"Laut utara dan Samudra Abrax", title:"Pelayaran dan Poison Starlight", text:"Aximuth menuntun Vaughn ke bangkai kapal, pulau, gua bawah laut, Ashenreach, dan jalur aman keluar-masuk Poison Starlight."},
-      {date:"1.800 TE · Masa kini", place:"Poison Starlight", title:"Jarum mengarah ke utara", text:"Kabar terakhir menyebut jarum telah menunjuk ke utara selama berbulan-bulan—ke perairan yang pernah menelan armada Vaughn."}
-    ]
-  },
+  
+{
+  name: "Aximuth",
+  id: "DK-0764",
+  grade: "B+",
+  threat: "C",
+  rarity: 4,
+  control: "Mudah Dikendalikan",
+  secrecy: "Sedang",
+  owner: "Vaughn Blackwood",
+  completion: 45,
+  type: "Navigasi",
+  symbol: "✧",
+  tone: "gold",
+
+  description: "Aximuth adalah kompas saku yang menunjukkan arah menuju sesuatu yang paling diinginkan penggunanya. Ia tidak membaca keinginan yang diucapkan, melainkan keinginan yang paling menentukan arah hidup pengguna.",
+
+  physical: "Aximuth berbentuk kompas saku klasik bergaya minimalis, dengan casing bundar berdiameter 5–6 cm dan tebal sekitar 1,5 cm. Bodinya terbuat dari campuran logam hitam pekat dan emas. Emas hanya tampil sebagai garis tepi tipis yang melingkari casing dan sebagai bingkai jarum penunjuk di bagian dalam. Penutupnya berengsel dan bisa dibuka-tutup seperti kompas saku pada umumnya, menampilkan sebatang jarum emas tunggal yang terus bergerak halus meski dalam keadaan diam. Permukaan di bawah jarum polos, tanpa huruf arah mata angin maupun skala apa pun. Di permukaan luar penutup terukir bintang bersudut enam dalam bentuk timbul, dengan sebutir permata merah sebesar biji jagung tertanam persis di titik pusatnya. Aximuth digantung pada rantai logam sepanjang 20–25 cm, cukup panjang untuk dikalungkan atau diselipkan ke saku jaket. Kilau logamnya terjaga meski telah berpindah tangan berkali-kali, tanpa jejak karat maupun goresan berarti.",
+
+  physicalInterpretation: "Sejumlah peneliti menduga unsur-unsur visual ini bukan sekadar hiasan. Enam sudut bintang ditafsirkan sebagai enam arah mata angin utama, sementara permata merah di pusatnya dianggap melambangkan arah ketujuh yang tidak tergambar: arah hati, yang tidak bisa dipetakan tetapi selalu menjadi rujukan sebenarnya. Permukaan yang kosong dibaca sebagai petunjuk bahwa Aximuth tidak mengenal utara, selatan, timur, atau barat. Ia hanya mengenal arah menuju sesuatu yang diinginkan. Logam hitam di sekeliling casing kerap dibaca sebagai jalan yang belum dijelajahi, dan emas di tepinya sebagai tujuan di ujung jalan itu. Tidak ada catatan resmi yang mengonfirmasi tafsir ini, tetapi kemiripannya dengan cara kerja Aximuth membuat teori itu bertahan.",
+
+  gradeReason: "B+ — Aximuth memiliki spesialisasi navigasi dengan presisi luar biasa, tetapi efektivitasnya sepenuhnya bergantung pada kemampuan pengguna menindaklanjuti petunjuknya. Artefak ini tidak bisa memengaruhi benda, mengubah keadaan, atau menjamin tercapainya tujuan. Nilai strategisnya sangat tinggi, tetapi tidak bisa diterjemahkan menjadi kekuatan langsung.",
+
+  threatReason: "C — Aximuth tidak menyerang atau mencelakai siapa pun secara langsung dan tidak menambah daya rusak apa pun pada pemakainya. Ancamannya bersifat tidak langsung. Kemampuannya menemukan orang yang bersembunyi, jalur masuk ke wilayah yang dijaga ketat, atau lokasi sesuatu yang berharga bisa disalahgunakan, dan seberapa berbahaya hasilnya bergantung pada niat serta kesabaran pemakainya.",
+
+  rarityReason: "★★★★☆ — Aximuth tercatat sebagai salah satu artefak penunjuk arah paling akurat yang pernah terdokumentasi, dan belum ada artefak lain dengan mekanisme navigasi berbasis keinginan terdalam yang sebanding presisinya. Ia tidak mencapai bintang penuh karena dalam kategori artefak pemandu atau pencari ia bukan satu-satunya, hanya yang paling presisi dan paling sulit ditiru.",
+
+  controlReason: "Mudah Dikendalikan — arah yang ditunjukkan konsisten selama keinginan pengguna tulus. Tidak ada unsur acak dalam mekanismenya, dan batasannya terletak pada seberapa jujur pengguna terhadap keinginannya sendiri.",
+
+  legal: "Tidak terdaftar dan tidak diklaim otoritas mana pun. Perpindahan tangannya yang tercatat terjadi lewat jalur pribadi (pelunasan utang), bukan lewat jalur resmi kerajaan atau lembaga mana pun.",
+
+  abilities: [
+    "Menunjukkan arah menuju sesuatu yang paling diinginkan pengguna, apa pun wujudnya.",
+    "Menunjukkan jalur dengan risiko keseluruhan paling rendah yang tersedia menuju tujuan itu."
+  ],
+
+  abilityDetails: "Pengguna membuka penutup lalu memusatkan pikiran. Jarum bergerak perlahan selama beberapa detik sebelum menetap pada satu arah. Yang dibaca Aximuth bukan keinginan yang diucapkan, melainkan keinginan yang paling menentukan arah hidup pengguna pada saat itu, tanpa menimbang moralitas, kedalaman emosi, atau lamanya keinginan itu dipendam. Karena itu arahnya kadang tidak sesuai harapan. Seseorang yang mengira dirinya menginginkan balas dendam bisa saja diarahkan ke sesuatu yang lain, karena yang sebenarnya ia cari adalah pengakuan dari orang yang menyakitinya.\n\nAximuth tidak mencari benda yang berkaitan dengan keinginan. Ia mencari keberadaan, peristiwa, atau rangkaian kemungkinan yang paling memungkinkan keinginan itu terwujud. Pengguna yang menginginkan kekayaan diarahkan ke harta yang benar-benar ada, entah simpanan terpendam atau seseorang yang mampu memberikannya. Pengguna yang menginginkan balas dendam diarahkan ke keberadaan orang yang dituju. Keinginan yang terdengar abstrak seperti kebahagiaan diterjemahkan menjadi seseorang atau tempat yang menjadi sumber nyata kebahagiaan itu. Jika sebuah keinginan tidak bisa dicapai secara langsung, jarum menunjuk langkah pertama yang harus ditempuh.\n\n\"Rute teraman\" bukan jaminan keselamatan. Aximuth hanya menunjukkan jalur dengan risiko terendah dari yang tersedia, tidak bisa menghapus bahaya yang memang tak terhindarkan, dan tidak melindungi pengguna dari keputusannya sendiri setelah meninggalkan jalur itu. Kadang jalur yang ditunjuk justru tampak lebih berbahaya daripada jalur lain, padahal hanya itu yang memberi peluang berhasil.",
+
+  weakness: "1. Hanya merespons keinginan yang menentukan arah hidup pengguna, bukan amarah atau dorongan sesaat.\n\n2. Tidak bisa menunjukkan arah menuju hal yang sepenuhnya abstrak dan tidak berwujud. Jarumnya diam total jika keinginan itu tidak punya bentuk nyata untuk dituju.\n\n3. Hanya bisa menunjuk satu tujuan pada satu waktu, dan tidak memberi tahu jarak, waktu tempuh, maupun identitas tujuannya. Pengguna harus menafsirkan sendiri apa yang ditunjukkan arah itu.\n\n4. Tidak bisa mengembalikan apa yang sudah tidak mungkin terjadi. Jika orang yang dicari telah meninggal, jarumnya mungkin menunjuk makamnya, bukan orangnya.\n\n5. Kepemilikan terikat pada jiwa pengguna dan secara teori hanya berpindah jika pemiliknya terbunuh. Orang lain mungkin bisa menggerakkan jarumnya sementara dalam kondisi yang belum diketahui, tetapi tidak bisa membentuk ikatan baru.\n\n6. Penggunaan berlebihan mengikis kemampuan pengguna menentukan keinginannya sendiri, secara bertahap. Pada tahap awal, pengguna terlalu sering memeriksa arah jarum sebelum mengambil keputusan penting. Pada tahap menengah, ia sulit membedakan keinginannya sendiri dari tujuan yang terus ditunjukkan kompas. Pada tahap lanjut, ia kehilangan inisiatif pribadi dan gelisah setiap kali tidak bisa mengikuti arah jarum, sambil tetap merasa bebas.",
+
+  activation: "Pengguna mengikat Aximuth pada jiwanya dengan meneteskan darahnya sendiri ke permukaan artefak saat bulan purnama. Ikatan ini bersifat permanen selama pengguna hidup. Setelah ikatan terbentuk, tidak diperlukan perintah verbal maupun sentuhan khusus. Cukup membuka penutup dan memusatkan pikiran pada keinginan yang ingin dicapai.",
+
+  compatibility: "1. Sangat rentan terhadap manipulasi emosi, karena dapat mengubah hasil pembacaan keinginan.\n\n2. Rentan terhadap manipulasi ingatan, karena berpotensi mengubah pemahaman pengguna tentang apa yang sebenarnya ia inginkan.\n\n3. Berpotensi terganggu oleh manipulasi jiwa, yang bisa menyentuh ikatan kepemilikannya.\n\n4. Sangat rentan terhadap kemampuan magnetik yang kuat, karena jarum dan mekanisme penunjuknya bisa terganggu atau dibelokkan paksa.\n\n5. Rute yang ditunjukkan bisa tidak lagi sesuai kondisi geografis jika ruang di sekitarnya terdistorsi.\n\n6. Pengaruh manipulasi takdir terhadap Aximuth belum pernah teruji.",
+
+  ownership: "Vaughn Blackwood — diperoleh dari pemilik sebelumnya sebagai pelunasan utang, lewat cara yang hingga kini tidak sepenuhnya bisa dijelaskan.",
+
+  market: "Tergolong tinggi, tetapi Aximuth tidak diperjualbelikan secara terbuka sejak berada di tangan Vaughn. Efeknya justru terasa di pasar lain. Sejak kabar keberhasilan Vaughn keluar-masuk Poison Starlight menyebar, harga peta laut kuno dan jasa pemandu ekspedisi ke kawasan itu melonjak tajam, karena banyak kapten lain berusaha meniru rutenya tanpa artefak yang sama. Sebagian besar berakhir sebagai kapal yang tidak kembali.\n\nNilainya bagi sebagian kalangan jauh melampaui harga. Pemburu artefak, keluarga bangsawan yang kehilangan anggota keluarga, kerajaan yang mencari peninggalan kuno, dan orang-orang yang mencari seseorang dari masa lalu sama-sama membicarakannya, meski sebagian besar tidak pernah melihatnya.",
+
+  research: "Tidak ada satu pun pandangan yang menguasai perdebatan soal Aximuth. Profesor Aldren Voss dari Akademi Elvador meyakini artefak ini membaca keinginan hati secara harfiah, sesuatu yang murni dan tidak bisa dibohongi. Catatan penelitiannya yang paling sering dikutip berbunyi:\n\n\"Kompas tidak pernah menunjukkan jalan yang salah. Manusialah yang terlalu sering berbohong kepada dirinya sendiri.\"\n\nSeorang penilai senior rumah lelang Blackwood, dalam memo internal yang bocor ke kalangan pedagang, menolak perdebatan metafisik itu. Menurutnya Aximuth membaca pola keputusan bawah sadar pemakainya, dan ia menilai kompas ini \"tidak bisa dilelang karena nilainya habis begitu pemiliknya berhenti jujur.\"\n\nMantan juru mudi di armada Vaughn, dalam wawancara lepas di pelabuhan, menggambarkannya lain lagi. Baginya jarum itu bukan menunjuk, melainkan menarik, dan ia bisa merasakan tarikannya di perut sebelum jarumnya bergerak.\n\nSeorang pemandu ekspedisi tua yang pernah memakai Aximuth dalam waktu singkat, dengan izin pemiliknya saat itu, bercerita dengan nada yang lebih datar. Ia mengaku jarumnya bergerak untuknya selama beberapa minggu dan berhenti begitu pemiliknya menarik izin itu. Sebelum berhenti, katanya, ia sudah mulai berkata pada dirinya sendiri: \"Aku bisa berhenti kapan saja. Hanya saja, aku belum sampai.\"",
+
+  history: [
+    {
+      date: "TE Tidak Diketahui",
+      place: "Tidak diketahui",
+      title: "Asal-usul yang tidak terpecahkan",
+      text: "Aximuth tidak punya catatan penciptaan. Klasifikasi kosmologisnya pun belum terpastikan: sebagian akademisi memasukkannya ke dalam 74 Artefak Pertama, sebagian lain menduganya buatan peradaban kuno yang meniru pola mereka. Kedua pihak memakai satu-satunya bukti yang sama, yaitu kesederhanaan wujudnya.\n\nCatatan arkeolog menyebut pemeriksaan fisik tidak menemukan jejak tempaan, tanda pengrajin, ataupun aus pada logam yang sudah berpindah tangan berkali-kali. Bintang bersudut enam di penutupnya juga tidak cocok dengan lambang peradaban mana pun yang terdokumentasi.\n\nSatu-satunya kutipan kuno yang beredar adalah prasasti dari pelabuhan Tassev di Benua Navor, yang menyebut jarum yang \"tahu isi dada pemegangnya.\" Prasasti itu sempat dipakai dalam banyak telaah, termasuk telaah Akademi Elvador, sampai penelitian lanjutan menunjukkan ia dipahat sekitar 1.650 TE oleh seorang penjual naskah yang menyiapkannya untuk pembeli koleksi. Sejak itu, tidak ada sumber kuno yang bisa dipercaya untuk Aximuth."
+    },
+    {
+      date: "± 1.100–1.500 TE",
+      place: "Pesisir Navor ke arah utara",
+      title: "Saudagar yang mengikuti jarum",
+      text: "Pemilik tertua yang bisa dikaitkan dengan Aximuth adalah seorang saudagar yang menghabiskan sisa hidupnya berkelana mengikuti jarum, tanpa mencapai apa pun yang bisa ia sebut tujuan. Hanya dua catatan yang menyebutnya, dan keduanya bertentangan. Buku bea pelabuhan Tassev mencatat ia wafat di sebuah dermaga selatan, sementara catatan rombongan karavan menyebutnya berjalan terus ke utara sampai rombongan itu berpisah dengannya.\n\nPenduduk dusun yang pernah memberinya makan menceritakan hal ketiga. Orang itu menolak ditanya mau ke mana dan selalu menjawab bahwa ia sedang mengikuti sesuatu. Dua dusun mengaku pernah menawarinya pekerjaan dan tempat tinggal, dan ia menolak keduanya tanpa marah, seolah membayangkan hidup yang berhenti saja sudah di luar kemampuannya.\n\nVersi yang paling sering diulang di kedai-kedai Navor datang belakangan dan jelas bernada moral: saudagar itu bukan tersesat, ia hanya tidak jujur pada dirinya sendiri, dan jarum yang tidak bisa dibohongi mengikuti kekosongan itu ke mana pun ia pergi. Tidak ada satu pun dokumen sezaman yang mendukung tafsir itu."
+    },
+    {
+      date: "Setelah ± 1.500 TE",
+      place: "Tidak diketahui",
+      title: "Dua abad tanpa catatan",
+      text: "Setelah kisah saudagar tersebut, lebih dari dua abad tidak ada catatan sama sekali tentang di mana Aximuth berada."
+    },
+    {
+      date: "± 1.740–1.770 TE",
+      place: "Niverra dan Avrence, Benua Tengah",
+      title: "Di tangan The Collector",
+      text: "Ketika Aximuth muncul lagi dalam catatan, ia sudah ada di tangan The Collector dan dipakai menembus wilayah-wilayah berbahaya dalam pencarian artefak langka. Cara ia sampai ke sana tidak ada dalam catatan mana pun.\n\nYang tersisa dari masa ini adalah tiga pencurian dengan pola yang sama. Setiap pencuri membawa Aximuth pergi, lalu terdampar kembali di kota asalnya dalam hitungan hari tanpa berhasil membawanya lebih jauh.\n\nKesaksian tentang sebabnya berbeda-beda. Informan di Niverra bersumpah para pencuri kembali sendiri sambil membawa kompas itu, sementara pelacak di Avrence mengaku menemukan satu pencuri dalam keadaan bingung di jalan pulang, tidak mampu menjelaskan mengapa ia berbalik. Seorang pemilik rumah gadai di Niverra bersaksi bahwa Aximuth ditemukan kembali di ambang pintunya pagi berikutnya, padahal ia yakin telah menguncinya di peti."
+    },
+    {
+      date: "± 1.771 TE",
+      place: "Elvador atau sebuah kapal yang sedang berlabuh",
+      title: "Perpindahan kepada Vaughn Blackwood",
+      text: "Aximuth berpindah dari The Collector ke Vaughn Blackwood sebagai pelunasan utang, dan penyelesaian itu tidak merenggut nyawa The Collector, padahal ikatan darah artefak ini seharusnya membuat itu mustahil.\n\nTiga kesaksian bertahan dan semuanya tampak benar. Seorang perantara menyebut The Collector menyerahkannya dengan sadar, rumah lelang Blackwood mencatatnya sebagai penyelesaian utang, dan seorang saksi di dermaga melihat The Collector meninggalkan tempat itu dalam keadaan sehat. Tidak satu pun menjelaskan bagaimana ikatan itu terputus.\n\nDokumen tertulisnya hanya satu, yaitu buku besar rumah lelang Blackwood, yang mencatatnya sebagai \"penyelesaian akun.\" Pemeriksaan belakangan oleh seorang auditor independen menunjukkan entri itu ditulis dengan tinta berbeda dan disisipkan di antara halaman yang tanggalnya lebih awal. Siapa yang memolesnya dan untuk apa belum jelas.\n\nSebagian kolektor menduga ada celah dalam ikatan darah yang tidak pernah terdokumentasi. Sebagian lain percaya The Collector membayar harga lain malam itu. Ada pula dugaan bahwa The Collector mungkin tidak pernah benar-benar menjadi pemilik terikatnya."
+    },
+    {
+      date: "± 1.772–1.778 TE",
+      place: "Pesisir utara Benua Valdren dan berbagai wilayah ekspedisi",
+      title: "Pelayaran dan penemuan Ashenreach",
+      text: "Di tangan Vaughn, Aximuth menemukan pemakai yang cocok. Ia menuntun Vaughn ke bangkai kapal kuno, pulau-pulau tak bernama, gua bawah laut yang sarat harta dan artefak langka, serta jalur-jalur tersembunyi di padang pasir selatan.\n\nSetiap temuan diserahkan ke rumah lelang Blackwood, dan nama keluarga itu makin disegani di dunia perdagangan artefak. Pencapaian yang paling melekat pada namanya adalah Ashenreach, permukiman yang tenggelam berabad-abad silam dan dianggap dongeng setelah puluhan ekspedisi gagal menemukan reruntuhannya. Vaughn menemukannya dalam satu pelayaran, tanpa peta maupun catatan lama.\n\nCatatan resmi kerajaan itu bisu. Arsip istana hanya menyisakan lembar-lembar bernomor yang terpotong rapi, dan satu catatan pinggir yang menyebut urusan Ashenreach \"tidak untuk dicatat.\" Nyanyian pelaut dan kisah dusun nelayan menyimpan versi berbeda tentang cahaya di bawah ombak dan perahu-perahu kecil yang menghindari satu titik laut tertentu."
+    },
+    {
+      date: "± 1.779 TE",
+      place: "Dermaga Blackwood di Elvador dan perairan utara",
+      title: "Ekspedisi ke utara",
+      text: "Beberapa hari sebelum satu pelayaran, jarum Aximuth berhenti bergerak. Catatan tentang berapa lama jarum itu diam tidak sama: catatan pribadi seorang pemilik anonim menyebut tujuh hari, buku harian seorang juru mudi menyebut sembilan, dan wakil kapten Vaughn belakangan menyebut tiga.\n\nKetika jarum bergerak lagi, ia menunjuk ke perairan utara yang menurut desas-desus adalah tempat terakhir ayah Vaughn terlihat sebelum lenyap bertahun-tahun silam. Vaughn mengerahkan seluruh armadanya ke sana.\n\nMereka diterjang badai yang tidak tercatat di peta mana pun, dan hampir seluruh kapal tenggelam dalam semalam. Vaughn selamat, tetapi tidak mau menjelaskan apa yang ia cari malam itu. Catatan tentang santunan kepada keluarga awak kapal juga saling bertentangan."
+    },
+    {
+      date: "± 1.780-an–1.795 TE",
+      place: "Poison Starlight, Samudra Abrax",
+      title: "Jalur berbahaya Poison Starlight",
+      text: "Kegagalan di utara tidak menghentikan Vaughn. Pencapaiannya yang paling dibicarakan setelahnya adalah keluar-masuk Poison Starlight dengan selamat, kawasan laut yang racun udara dan airnya tidak bisa dinetralisir penawar mana pun.\n\nBanyak kapten berpengalaman mencoba menerobosnya dan tidak kembali, sedangkan Vaughn masuk dan keluar berulang kali dengan tangan penuh harta. Keberhasilan yang konsisten itu membuat sebagian orang bertanya apakah Aximuth benar-benar menunjuk ke harta, atau apakah artefak itu membaca sesuatu tentang keinginan terdalam Vaughn yang belum ia pahami sendiri.\n\nSetelah kabar keberhasilannya tersebar, kapten-kapten lain menirunya tanpa Aximuth, dan sebagian besar masuk ke dalam daftar kapal hilang.\n\nSeorang pedagang kecil dikabarkan pernah meminjam kompas itu dari Vaughn selama semalam untuk mencari seseorang yang ia cintai di masa muda. Setelah bertahun-tahun mengikuti arahnya, ia hanya menemukan sebuah nisan yang sudah ditumbuhi lumut. Jika benar, kisah ini menunjukkan bahwa orang yang bukan pemilik terikatnya mungkin tetap bisa menggerakkan jarum."
+    },
+    {
+      date: "1.800 TE — Masa Kini",
+      place: "Poison Starlight dan sekitarnya",
+      title: "Jarum yang menunjuk ke utara",
+      text: "Aximuth masih di tangan Vaughn, yang kini dikenal secara tidak resmi sebagai penguasa de facto perairan Poison Starlight. Namun orang-orang dekat yang pernah melihat kompas itu belakangan membawa kabar yang janggal. Jarumnya disebut menunjuk ke satu arah yang sama berbulan-bulan lamanya, ke utara, ke arah perairan yang menelan armadanya. Vaughn tidak terlihat berlayar ke sana lagi.\n\nAda yang menafsirkan itu sebagai tanda ia sudah mendapat apa yang ia cari, dan sebagian lain sebagai tanda ia masih mencari tetapi takut menjawabnya. Ada juga yang percaya arah itu bukan lagi keinginan Vaughn, melainkan keinginan yang diambil alih oleh kompasnya sendiri. Dugaan yang paling jarang diucapkan keras-keras adalah bahwa jarum itu mungkin tidak keliru sama sekali, dan yang belum Vaughn akui hanyalah apa yang sebenarnya ia inginkan di utara. Belum ada yang tahu mana yang benar."
+    }
+  ]
+},
+
   {
     name: "Nyx", id: "EV-0359", grade: "A+", threat: "A−", rarity: 5, control: "Sulit Dikendalikan", secrecy: "Bertingkat · mendekati Black Archive", owner: "Pandora", completion: 40, type: "Penetral konsekuensi", symbol: "◉", tone: "silver",
     description: "Cairan perak hidup yang mengambil umur pengguna sebagai bayaran untuk menetralkan konsekuensi negatif artefak lain.",
