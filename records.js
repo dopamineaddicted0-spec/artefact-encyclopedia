@@ -109,42 +109,245 @@ window.ARTEFACTS = [
   ]
 },
 
-  {
-    name: "Nyx", id: "EV-0359", grade: "A+", threat: "A−", rarity: 5, control: "Sulit Dikendalikan", secrecy: "Bertingkat · mendekati Black Archive", owner: "Pandora", completion: 40, type: "Penetral konsekuensi", symbol: "◉", tone: "silver",
-    description: "Cairan perak hidup yang mengambil umur pengguna sebagai bayaran untuk menetralkan konsekuensi negatif artefak lain.",
-    abilities: ["Memberi imunitas dari konsekuensi negatif artefak lain yang dipegang bersamaan.", "Berubah menjadi bentuk apa pun dalam batas 80 × 50 × 10 cm dan dapat membuat dirinya tembus pandang."],
-    physical: "Cairan perak mengilap dengan permukaan yang bergerak seperti gelombang. Saat diam, ia menggumpal menjadi bola pipih seperti merkuri; dingin sebelum menyesuaikan suhu tangan.",
-    weakness: "Imunitas dibayar dengan sisa umur yang tidak dapat dipulihkan. Nyx tidak dapat mengambil umur yang belum dimiliki; kelebihan harga menimpa pengguna. Jika efek yang dialihkan seharusnya membunuh berulang kali, tubuh dapat tidak aktif 1–5 hari. Kepemilikan berpindah saat orang lain menyaksikan wujud aslinya secara langsung.",
-    activation: "Genggam Nyx bersamaan dan bersentuhan langsung dengan artefak yang ingin dinetralkan.",
-    compatibility: "Bekerja berdampingan dengan artefak lain, namun tidak menghapus batas kapasitas, jangkauan, syarat aktivasi, atau konsekuensi yang menimpa pihak ketiga. Cermin dan kemampuan penyingkap berpotensi memicu perpindahan kepemilikan.",
-    legal: "Tidak terdaftar; belum dikonfirmasi secara resmi oleh otoritas.", market: "Belum ada transaksi mendekati nilainya. Jika keaslian Nyx dikonfirmasi, kolektor memperkirakan nilainya melampaui aset beberapa kerajaan kecil.",
-    research: "Akademi Elvador menyebutnya mungkin “cairan kesadaran” yang menghindari observasi. Klan Renauld menilai ia benda mati dengan sifat optik tak biasa. Pemerhati Artefak Independen menduga bentuk yang terlihat merupakan pantulan ekspektasi pengamat.",
+  
+{
+  name: "Nyx",
+  id: "EV-0359",
+  grade: "A+",
+  threat: "A−",
+  rarity: 5,
+  control: "Sulit Dikendalikan",
+  secrecy: "Bertingkat · mendekati Black Archive",
+  secrecyReason: "Bertingkat, mendekati Black Archive pada tingkat mekanisme. Keberadaannya banyak dibicarakan tetapi diragukan, jadi namanya dikenal luas namun belum ada yang bisa memastikan keberadaannya secara nyata. Identitasnya hanya diketahui lingkaran kecil kolektor yang menduga cairan perak milik Pandora adalah Nyx. Mekanismenya hampir tidak diketahui siapa pun: cara kerja, harga sesungguhnya, dan aturan perpindahan kepemilikannya.",
+  owner: "Pandora",
+  completion: 40,
+  type: "Penetral konsekuensi",
+  symbol: "◉",
+  tone: "silver",
+
+  description: "Nyx adalah cairan perak hidup yang memberikan imunitas terhadap konsekuensi negatif yang dibebankan kepada pengguna akibat penggunaan artefak lain. Namun, Nyx tidak menghapus konsekuensi tersebut. Ia memindahkan harganya kepada umur pengguna.",
+
+  physical: "Nyx berwujud cairan kental berwarna perak mengilap, dengan permukaan yang selalu bergerak pelan seolah bergelombang sendiri meski tidak disentuh. Saat diam, ia menggumpal menjadi bola pipih bertekstur seperti merkuri. Suhunya dingin sesaat sebelum menyesuaikan diri dengan tangan penggunanya, dan kilaunya memantul seperti cermin buram tanpa jejak atau pola apa pun. Dalam bentuk padat, kilau dan tekstur licin itu tetap terjaga, dengan batas dimensi maksimal panjang 80 cm, lebar 50 cm, dan tebal 10 cm.",
+
+  gradeReason: "A+ — Kemampuannya menetralkan kekurangan artefak lain secara menyeluruh membuatnya salah satu artefak paling dicari di dunia kolektor, karena secara efektif melipatgandakan potensi artefak apa pun yang dipakai berdampingan dengannya. Bayarannya bukan angka simbolis. Menetralkan efek samping satu artefak kelas tinggi dalam pertarungan penuh bisa memotong umur pengguna hingga belasan tahun, dan menggabungkan beberapa artefak berat sekaligus tercatat pernah memotong umur seseorang lebih dari tiga dekade dalam semalam. Ia tidak mencapai SSS karena harga itu sendiri adalah batasnya: semakin jauh kemampuan Nyx dieksploitasi, semakin dekat penggunanya dengan kematian karena umur yang habis begitu saja.",
+
+  threatReason: "A− — Nyx sendiri tidak menyerang, tetapi statusnya sebagai pengganda kekuatan artefak lain membuatnya salah satu alat paling berbahaya di tangan yang tepat. Ancamannya bersifat tidak langsung, namun nyata, dan sangat bergantung pada artefak yang dipakai bersamanya.",
+
+  rarityReason: "★★★★★ — Tidak ada artefak lain yang tercatat mampu menghapus harga dari artefak lain. Artefak yang mendekati hanya mampu meniru atau menguatkan kemampuan, bukan menggeser bayaran yang harus ditanggung penggunanya.",
+
+  controlReason: "Sulit Dikendalikan — bukan karena wujudnya yang cair, melainkan karena potongan umur tidak bisa diprediksi sebelum efeknya terjadi. Harga dihitung dari berat konsekuensi yang seharusnya diterima pengguna, bukan dari jumlah artefak, sehingga pengguna baru tahu berapa yang dibayar setelah netralisasi selesai. Kombinasi tertentu diketahui menghasilkan potongan jauh lebih besar dari perkiraan.",
+
+  legal: "Tidak terdaftar di otoritas mana pun. Status hukumnya praktis tidak jelas, karena keberadaannya belum pernah dikonfirmasi secara resmi oleh pihak berwenang mana pun.",
+
+  abilities: [
+    "Memberikan imunitas dari konsekuensi negatif yang dibebankan kepada pengguna akibat penggunaan artefak lain yang dipegang bersamaan dengannya.",
+    "Berubah bentuk menjadi apa pun dalam batas dimensi yang ada, dan bisa membuat dirinya sendiri tembus pandang."
+  ],
+
+  abilityDetails: "Nyx tidak menghapus kekurangan itu dari artefak yang dinetralkan. Ia memindahkan harganya ke umur penggunanya, sehingga efek samping yang seharusnya menggerogoti tubuh, mengunci gerak, atau melukai pemakainya tidak lagi terasa, tetapi umur terus berkurang. Dua artefak ringan bisa lebih murah daripada satu artefak dengan efek samping yang sangat berat.\n\nCakupannya terbatas pada beban yang jatuh pada pengguna. Nyx tidak menambah jangkauan artefak, tidak menghapus batas kapasitasnya, tidak membatalkan syarat aktivasinya, tidak memperbaiki artefak yang rusak, dan tidak bisa menghapus konsekuensi yang dibebankan kepada pihak ketiga.\n\nDalam perubahan bentuk, Nyx hanya mengubah bentuk fisiknya, bukan menciptakan materi baru. Volume dan beratnya tetap, ia tidak bisa membelah diri menjadi beberapa entitas mandiri, dan bentuk yang ditirunya tidak membawa fungsi benda aslinya. Nyx bisa menyerupai pedang, tetapi tidak tajam seperti pedang logam.",
+
+  weakness: "• Mengambil bayaran atas imunitas yang diberikan berupa umur pengguna, dan umur yang diambil tidak bisa dipulihkan.\n\n• Tidak bisa mengambil umur yang belum dimiliki pengguna. Jika harga netralisasi melampaui sisa umur, Nyx hanya mengambil seluruh sisa umur itu, dan bagian kekurangan yang belum terbayar menimpa pengguna pada saat yang sama.\n\n• Jika konsekuensi yang dinetralkan seharusnya membunuh pengguna berulang kali, tubuhnya jatuh ke ketidakaktifan selama 1 hingga 5 hari, tergantung tingkat keparahan konsekuensi yang dialihkan. Selama itu Nyx tidak bisa memberikan perlindungan tambahan.\n\n• Pengguna harus menyamarkan wujud asli Nyx untuk mempertahankan kepemilikannya. Kepemilikan berpindah jika pihak lain menyaksikan wujud aslinya secara langsung dan real-time, dengan mata telanjang atau lewat pantulan cermin. Foto, lukisan, rekaman, maupun mimpi tidak memicu perpindahan, karena representasi tidak langsung terhadap Nyx selalu tidak konsisten satu sama lain.",
+
+  activation: "Nyx harus dipegang bersamaan dengan artefak yang ingin dinetralkan kekurangannya. Cukup digenggam berdampingan, tanpa ritual atau kata kunci khusus. Tanpa kontak fisik langsung dengan artefak yang dituju, efek netralisasi tidak bekerja sama sekali, sekalipun keduanya berada dalam jarak sangat dekat.\n\nPerpindahan kepemilikan berlaku otomatis dan tidak mensyaratkan pengamat memahami apa yang ia lihat. Seorang pelayan yang melihat wujud aslinya tanpa tahu itu artefak tetap menjadi pemilik baru dan langsung bisa menggunakannya. Kepemilikan berpindah kepada individu pertama yang menyaksikan wujud aslinya secara utuh dan langsung. Jika beberapa orang melihatnya bersamaan tanpa selisih waktu yang bisa ditentukan, perpindahan tertunda sampai ada satu pengamat yang memenuhi syarat secara eksklusif. Nyx tetap berada di tempat terakhirnya dan hanya berhenti merespons pemilik lama, sehingga perpindahan tidak selalu terlihat dari luar. Pemilik sendiri tidak kehilangan Nyx hanya karena melihatnya.",
+
+  compatibility: "• Dirancang untuk dipakai berdampingan dengan artefak lain, dan itulah fungsi utamanya. Namun makin berat konsekuensi yang dinetralkan, makin besar umur yang terpotong dari pengguna.\n\n• Tidak berpengaruh pada kekurangan artefak yang bukan beban atas pengguna, seperti batas jangkauan, kapasitas, atau syarat aktivasi.\n\n• Kemampuan yang memaksa wujud asli terlihat, seperti cermin, pantulan, atau cahaya penyingkap, berpotensi memicu perpindahan kepemilikan.",
+
+  ownership: "Pandora — aktif digunakan, dengan wujud aslinya terus disamarkan untuk mempertahankan kepemilikan. Cara ia memperolehnya tidak diketahui secara pasti.",
+
+  market: "Belum ada transaksi yang mendekati nilainya. Bahkan di kalangan kolektor superkaya, memiliki Nyx dianggap berada di luar jangkauan uang biasa. Jika keasliannya suatu saat terkonfirmasi secara publik, sejumlah pihak meyakini nilainya akan melampaui aset gabungan beberapa kerajaan kecil.",
+
+  research: "Akademi Elvador, lewat sejumlah peneliti yang mencoba mendokumentasikan Nyx dari kejauhan, menyimpulkan bahwa artefak ini kemungkinan bukan benda tunggal, melainkan semacam \"cairan kesadaran\" yang secara aktif menghindari observasi. Teori itu muncul setelah lebih dari selusin upaya dokumentasi mereka gagal total, dengan hasil gambar yang selalu berbeda meski diambil pada momen yang sama.\n\nKlan Renauld dari Elrandor, kolektor artefak yang reputasinya sudah dikenal luas, secara terbuka meragukannya. Menurut catatan pribadi keluarga itu, jauh lebih masuk akal bila Nyx benda mati dengan sifat optik yang tidak biasa, dan seluruh cerita tentang \"kesadaran\" hanyalah proyeksi ketakutan manusia terhadap sesuatu yang tidak bisa mereka pahami sepenuhnya.\n\nSebuah kelompok yang menyebut diri Pemerhati Artefak Independen, kumpulan mantan pemburu artefak yang berhenti aktif tetapi masih mengikuti dunia kolektor dari jauh, mengajukan pandangan ketiga. Menurut mereka Nyx tidak sadar dalam arti berpikir, tetapi bereaksi terhadap niat pengamatnya, sehingga wujud yang tertangkap kamera maupun mata manusia adalah pantulan ekspektasi si pengamat, bukan wujud aslinya.\n\nSeorang peneliti yang menekuni perhitungan umur tubuh mengajukan pembacaan lain tentang Pandora. Menurutnya Nyx mengambil sisa umur, bukan mempercepat penuaan, sehingga seseorang bisa tampak muda dan sehat sementara sisa hidupnya sebenarnya tinggal sedikit. Ia mengakui teori itu tidak bisa diuji. Tidak ada yang tahu berapa umur yang sudah dibayar Pandora, dan tidak ada yang bisa menanyakannya.\n\nSeorang mantan pengurus penginapan yang pernah melayani Pandora selama beberapa musim menawarkan kesaksian yang lebih membumi. Menurutnya, kamar yang disewa Pandora selalu diminta tanpa cermin, dan jika ada, ia menutupnya dengan kain sebelum menaruh barang. Ia juga menyebut Pandora tidak pernah tampak tidur lebih dari beberapa jam. Ia tidak bisa menjelaskan hubungan kedua kebiasaan itu dengan Nyx, dan tidak tertarik mencoba.\n\nThe Collector, dalam salah satu pernyataan langka tentang Nyx, dikutip berkata singkat kepada seorang sekutunya: \"Aku tidak peduli apa isinya. Aku hanya ingin tahu apa yang membuat Pandora begitu yakin tidak akan pernah kalah.\" Pernyataan itu tidak menjelaskan apa pun secara ilmiah, tetapi sering dikutip di kalangan kolektor sebagai bukti bahwa bahkan musuh terdekat Pandora hanya menghormati Nyx lewat rasa takut yang tidak ia akui secara terbuka.",
+
+  history: [
+    {
+      date: "Zaman Purba / Pra-TE",
+      place: "Sebuah gua di wilayah yang kini termasuk Area Terlarang ke-1, Benua Tengah",
+      title: "Sang Cairan Abadi",
+      text: "Nyx tidak punya catatan penciptaan. Menurut ukiran peninggalan Balytra, ia sudah ada jauh sebelum kerajaan itu berdiri, dan raja pertamanya menemukannya secara tidak sengaja di sebuah gua. Klasifikasi kosmologisnya diperdebatkan. Sebagian akademisi memasukkannya ke dalam 74 Artefak Pertama karena tidak ada tanda ia pernah dibuat. Sebagian lain menolak, karena ukiran itu hanya memuat satu sebutan, \"Sang Cairan Abadi\", tanpa keterangan asal-muasal, dan ketiadaan catatan penciptaan tidak membuktikan ia tidak pernah diciptakan.\n\nCatatan Arkeolog: tim ekspedisi yang menggali ruang bawah tanah istana Balytra menyebut ruangan itu nyaris kosong, tanpa perabot atau sisa kehidupan sehari-hari, kecuali satu dinding yang dipenuhi ukiran dari lantai hingga langit-langit. Pahatan di dinding itu menggambarkan seorang raja menggenggam cairan perak yang tidak diam.\n\nCatatan Peradaban Kuno: Balytra berdiri di atas sistem perbudakan yang sangat ketat. Dalam kerangka itu Nyx tidak disebut sebagai senjata, melainkan sebagai lambang bahwa kekuasaan satu keluarga memang pantas tidak tersentuh."
+    },
+
+    {
+      date: "TE Tidak Diketahui, masa Balytra",
+      place: "Istana Balytra, di dekat perbatasan Area Terlarang ke-1",
+      title: "Pusaka para raja",
+      text: "Nyx diwariskan turun-temurun dari raja ke raja, tetapi ukiran mencatat hal ganjil. Hanya raja pertama dan raja terakhir yang menggunakannya langsung dalam pertempuran. Generasi di antara keduanya menyimpannya di ruang tertutup sebagai pusaka, tanpa sekali pun berani menanggung harga yang diminta.\n\nRaja terakhir, yang namanya sudah terlalu rusak untuk dibaca utuh, memakai Nyx berulang kali untuk memadamkan pemberontakan kecil di tambang dan ladang kerajaan. Pada bagian dinding yang lain, para pemahat menderetkan nama-nama yang panjang, yang diterjemahkan tim ekspedisi sebagai daftar budak yang dihukum setelah tiap pemberontakan padam. Setiap kali Nyx dipakai, umur sang raja terpotong tanpa ia sadari seberapa jauh harga yang sudah dibayar, dan ia makin bergantung padanya.\n\nCatatan di dinding berhenti pada bagian revolusi besar yang meruntuhkan Balytra, sebuah pemberontakan budak berskala penuh yang menembus istana. Tim Marveth menerjemahkannya bahwa sang raja sudah wafat lebih dulu karena umurnya habis. Seorang penerjemah dari Akademi Elvador, yang belakangan memeriksa salinan goresannya, membaca kata kerja terakhir yang terbaca sebagian itu secara berbeda: sang raja masih hidup ketika gerbang jebol, tetapi tidak punya sisa umur untuk dibayarkan, sehingga cairan perak di genggamannya tidak lagi menjawab. Kedua pembacaan itu sepakat pada satu hal. Artefak yang selama ini menjadi lambang tidak tersentuhnya keluarga itu gagal menyelamatkan pemiliknya pada saat ia benar-benar dibutuhkan."
+    },
+
+    {
+      date: "Pra-TE akhir – ± 1.700 TE",
+      place: "Tidak diketahui",
+      title: "Berabad-abad tanpa jejak",
+      text: "Setelah Balytra runtuh, Nyx tidak muncul dalam catatan apa pun selama berabad-abad. Jejak yang mungkin berkaitan hanya berupa pantangan di dusun-dusun sekitar Area Terlarang ke-1. Anak-anak di sana diajari untuk tidak menatap genangan perak yang bergerak sendiri, dan tidak menceritakannya kepada orang asing jika pernah melihatnya. Ahli cerita rakyat di Akademi Elvador menganggap itu takhayul tentang sisa tambang.\n\nSatu cerita lain beredar lewat tangan ketiga dan keempat, tanpa bisa dilacak sumber pertamanya. Seorang pedagang barang bekas di sebuah kota pesisir konon pernah menjual cairan perak dalam kendi kepada pembeli yang tidak ia kenal, dan menyebutnya \"merkuri yang tidak mau diam\". Ia tidak sempat bercerita lebih jauh karena dua minggu kemudian kendi itu hilang dari tokonya, dan ia sendiri tidak tahu siapa yang mengambilnya. Cerita itu tidak punya bukti, tetapi sebagian peneliti mengutipnya sebagai kemungkinan bahwa sebagian pemilik Nyx di masa itu bahkan tidak tahu mereka pernah memilikinya.\n\nRentang ini adalah celah terbesar dalam riwayat Nyx. Sejarawan yang jujur hanya bisa mengakui bahwa tidak ada yang tahu siapa saja yang menggenggamnya, berapa lama, atau bagaimana ia berpindah."
+    },
+
+    {
+      date: "± 1.760-an TE",
+      place: "Reruntuhan Balytra, di dekat perbatasan Area Terlarang ke-1, Benua Tengah",
+      title: "Ekspedisi dan ukiran yang dihapus",
+      text: "Ekspedisi arkeologi dari Kekaisaran Marveth menggali reruntuhan itu dengan tujuan awal yang sederhana: artefak kecil dan catatan sejarah umum. Yang mereka temukan di ruang bawah tanah istana jauh melampaui harapan siapa pun. Selain dinding ukiran, tim itu mencatat satu kemiripan yang mengejutkan. Pola simbol dan gaya pahatannya sangat mirip tradisi visual Suku Neffar, suku petarung yang kini menguasai gurun di selatan.\n\nSejumlah sejarawan Marveth mengajukan teori bahwa sebagian kelompok budak yang memenangkan revolusi bergerak ke selatan dan berbaur dengan masyarakat gurun Navor, sehingga budaya Neffar tumbuh dari percampuran itu. Para tetua Neffar yang dimintai tanggapan terbelah. Sebagian menerima kemungkinan itu, sebagian lain menolak keras, karena mereka tidak ingin asal-usul mereka diringkas sebagai sisa pemberontakan kerajaan lain. Sebagian tetua menuturkan kisah Balytra versi mereka sendiri, tanpa rantai maupun tambang, dan tidak bisa dicocokkan dengan ukiran mana pun.\n\nBeberapa tahun setelah ekspedisi pertama, tim kedua kembali dan mendapati dinding ukiran itu sudah terpahat rata. Bekas alat di permukaannya masih baru. Ada tiga dugaan tentang pelakunya. Sebagian menunjuk pihak Marveth yang ingin menyembunyikan sesuatu. Sebagian menunjuk keturunan masyarakat Balytra yang tidak ingin sejarah mereka diketahui. Sebagian lain menunjuk pihak yang berkepentingan agar keberadaan Nyx tidak diketahui. Seorang arkeolog senior menolak ketiganya dan berpendapat pemahatan itu mungkin tidak berhubungan dengan Nyx sama sekali. Salinan goresan milik tim pertama menjadi satu-satunya sumber yang tersisa. Para penggali lokal yang dulu dipekerjakan dari dusun terdekat hanya ingat satu hal: ruangan itu dingin bahkan di tengah hari, dan mereka menolak masuk setelah matahari condong."
+    },
+
+    {
+      date: "± 1.700-an TE, tanggal pasti tidak diketahui",
+      place: "Tersebar, dengan jejak terpadat di Benua Barat",
+      title: "Kemunculan Pandora",
+      text: "Ketika nama Nyx kembali muncul dalam catatan yang bisa diverifikasi, ia sudah jauh dari gurun asalnya dan pemiliknya bukan lagi raja, melainkan seorang pria yang dikenal hanya sebagai Pandora. Cara ia mendapatkannya hidup dalam tiga versi yang tidak cocok satu sama lain. Seorang informan di Avrence menyebut ia membelinya dari pedagang barang antik. Seorang kolektor tua menyebut ia memenangkannya lewat taruhan yang tidak pernah dijelaskan. Seorang mantan pelayan di rumahnya menyebut ia menerimanya dari orang yang sudah tidak lagi memilikinya, tanpa menjelaskan mengapa.\n\nPandora dikenal bukan hanya karena jumlah artefak yang ia pegang, tetapi karena caranya memakai mereka: terukur, presisi, hampir tanpa celah. Orang yang pernah berurusan dengannya puluhan tahun lalu dan bertemu lagi beberapa dekade kemudian melaporkan wajah dan posturnya nyaris tidak berubah. Itu bertentangan dengan harga yang diminta Nyx, dan sampai sekarang tidak ada yang bisa menjelaskan mengapa umur seseorang yang membayar dengan umur justru tampak tidak berkurang."
+    },
+
+    {
+      date: "± 1.730-an TE",
+      place: "Sebuah pelabuhan tak bernama",
+      title: "Pertemuan pertama dengan The Collector",
+      text: "Nama Pandora dan Nyx mulai benar-benar diperhitungkan setelah pertemuan pertamanya dengan The Collector. Keduanya datang dengan tujuan jelas. Pandora menginginkan 505, salah satu artefak paling berharga dalam koleksi The Collector, sementara The Collector sudah lama mengincar Nyx sejak mendengar rumor tentang kemampuannya menghapus kekurangan artefak lain. Negosiasi mereka gagal dan berubah menjadi pertarungan terbuka.\n\nThe Collector menyerang lebih dulu dengan tiga artefak ofensif sekaligus. Pandora membalas dengan beberapa artefak ofensif miliknya sendiri, jenis yang normalnya terlalu berisiko dipakai bersamaan karena efek sampingnya saling memperparah. Nyx, yang saat itu menyamar sebagai batu hitam di telapak tangannya, menetralkan seluruh kekurangan kombinasi itu: racun balik, kutukan pengunci, dan ledakan energi yang seharusnya melukai pemakainya. Pandora bisa menyerang habis-habisan tanpa risiko apa pun, sementara The Collector harus menanggung penuh setiap efek samping artefaknya dan mulai kewalahan lebih dulu.\n\nSatu-satunya saksi yang selamat tidak bisa memastikan siapa yang unggul. Ia hanya ingat bahwa The Collector mundur begitu menyadari Pandora bisa memakai kombinasi paling berbahaya tanpa melukai dirinya sendiri, dan bahwa Pandora gagal merebut 505 karena lawannya cukup licik untuk mundur sebelum kehilangan artefak itu. Seorang nelayan yang berlabuh dua dermaga dari sana bersumpah sosok bertopeng itu memegang cairan perak, bukan batu hitam. Tidak ada yang bisa menyelesaikan perbedaan itu."
+    },
+
+    {
+      date: "± 1.730-an–1.770-an TE",
+      place: "Tersebar, terutama di rumah-rumah lelang Niverra dan Elrandor",
+      title: "Perseteruan Pandora dan The Collector",
+      text: "Pertarungan itu hanya pembuka. Selama bertahun-tahun, keduanya terlibat dalam rangkaian konfrontasi dengan motif yang sama di baliknya: The Collector masih menginginkan Nyx, Pandora masih menginginkan 505, dan keduanya tahu rivalitas itu tidak akan selesai selama artefak incaran mereka belum berpindah tangan. The Collector, dengan koleksi artefak ofensif yang luar biasa, tidak berhasil menjatuhkan Pandora satu kali pun.\n\nDampaknya terasa jauh dari medan pertarungan. Beberapa rumah lelang di Niverra mulai mengatur jadwal agar kedua nama itu tidak pernah diundang pada hari yang sama, setelah satu pelelangan berakhir dengan ruang pamer rusak dan pembeli kecil yang kabur membawa uang muka mereka. Rivalitas itu akhirnya mereda tanpa pemenang yang jelas, setidaknya menurut versi yang beredar di ranah publik. Pandora tidak memberi keterangan apa pun, dan The Collector, seperti kebiasaannya, tidak mengonfirmasi maupun membantah."
+    },
+
+    {
+      date: "± 1.780-an TE",
+      place: "Tidak diketahui. Titik keberangkatannya adalah sebuah pelabuhan di Samudra Abrax",
+      title: "Pelayaran bersama Vaughn Blackwood",
+      text: "Bertahun-tahun setelah rivalitas itu mereda, Pandora tiba-tiba menemui Vaughn Blackwood, Raja Bajak Laut Barat Samudra Abrax yang namanya sudah lama disegani di dunia perdagangan artefak. Bagaimana keduanya saling kenal, dan urusan apa yang membawa seorang kolektor ke hadapan seorang kapten bajak laut, tidak ada dalam catatan mana pun. Tidak lama setelah pertemuan itu, keduanya berlayar bersama menuju tujuan yang tidak diungkap kepada siapa pun.\n\nKeberangkatan itu nyaris tidak punya saksi. Seorang juru tulis pelabuhan hanya mencatat bahwa sebuah kapal berangkat sebelum fajar dengan lampu padam, tanpa awak tambahan yang direkrut terbuka dan tanpa dokumen pelayaran di buku pelabuhan mana pun. Dua petunjuk lemah beredar sesudahnya, dan tidak ada yang bisa memastikan keduanya merujuk pada hal yang sama.\n\nSeorang mantan juru mudi di armada Vaughn menyebut kapal itu pulang tanpa satu peti panjang yang sebelumnya dibawa naik oleh Pandora. Sebuah rumah lelang mencatat hilangnya satu barang dari daftar simpanannya pada periode yang sama, tanpa keterangan apa pun. Apakah perjalanan itu berkaitan dengan Nyx tetap menjadi salah satu hal yang paling jarang dibicarakan, bahkan di lingkaran yang paling dekat dengan Pandora."
+    },
+
+    {
+      date: "Sebelum ± 1.795 TE",
+      place: "Pelabuhan Prevorn, Benua Tengah",
+      title: "Konfrontasi untuk merebut 101",
+      text: "Pandora dan Vaughn berdiri berdampingan melawan The Collector dalam konfrontasi yang tujuannya merebut 101. Pertarungan itu meluluhlantakkan dermaga dan sejumlah bangunan di sekitarnya, di tengah aktivitas pelabuhan yang berjalan seperti biasa. Hasilnya adalah kesepakatan yang tidak biasa: masing-masing menyerahkan satu artefak miliknya kepada The Collector sebagai syarat penghentian pertarungan. Nyx bukan salah satunya, dan ia tetap di tangan Pandora sesudahnya.\n\nBagi warga pelabuhan, yang tersisa lebih banyak dari sekadar kisah pertarungan. Dermaga yang hancur membuat pekerja harian kehilangan penghasilan selama berminggu-minggu. Beberapa keluarga nelayan harus memindahkan tempat tambatnya ke pelabuhan lain yang jaraknya setengah hari pelayaran."
+    },
+
+    {
+      date: "1.800 TE — Masa Kini",
+      place: "Benua Barat, diduga di sekitar basis kelompok Pandora",
+      title: "Bersekutu dan berseberangan",
+      text: "Nyx masih di tangan Pandora, dan wujud aslinya terus disamarkan. Belakangan, kelompok yang dipimpin Pandora dilaporkan bersekutu dengan Blood Demonic untuk menaklukkan perairan Poison Starlight, kawasan yang secara tidak resmi dikuasai Vaughn Blackwood. Itu berarti seseorang yang pernah berdiri berdampingan dengannya kini ada di sisi lain garis, dan sebagian pengamat bertanya apakah Nyx akan dipakai melawan sekutu lamanya.\n\nDua pertanyaan jarang diucapkan keras-keras. Pertama, rentang kosong berabad-abad antara runtuhnya Balytra dan kemunculan Pandora mungkin bukan celah dalam catatan, melainkan daftar pemilik yang satu per satu kehilangan Nyx karena seseorang menatapnya sedetik terlalu lama, sebagian bahkan tanpa tahu mereka pernah memilikinya. Kedua, Pandora punya tiga keanehan yang masing-masing bisa dijelaskan sebagai kebetulan: ia tidak tampak menua, ia mempertahankan kepemilikan Nyx jauh lebih lama daripada kebanyakan pemilik sebelumnya, dan ia berulang kali unggul atas The Collector dengan kombinasi artefak yang semestinya mematikan. Jika ketiganya berkaitan, ada sesuatu pada Pandora sendiri yang belum ada yang tahu."
+    }
+  ]
+},
+
+  
+{
+    name: "Void Talisman",
+    id: "QT-0642",
+    grade: "S",
+    threat: "B+",
+    rarity: 5,
+    control: "Sulit Dikendalikan",
+    secrecy: "Rendah untuk keberadaan · tinggi untuk mekanisme",
+    owner: "The Sage",
+    completion: 70,
+    type: "Ruang & transit",
+    symbol: "▱",
+    tone: "violet",
+
+    description: "Selembar kertas hitam bermotif tinta merah dan perak yang membuka jalan menuju ruang di antara realitas dan kehampaan. Melalui ruang tersebut, pengguna dapat berpindah tempat, mengirim serangan fisik, dan menyimpan benda di luar realitas.",
+
+    physical: "Kertas persegi panjang berukuran 12 × 7 cm dengan ketebalan 1 mm, berwarna hitam pekat. Satu sisi dihiasi tinta merah menyala membentuk motif sungai dan hujan, sementara sisi lainnya dihiasi tinta perak membentuk motif bulan sabit. Tidak ditemukan tanda tempaan, jahitan material, maupun proses manufaktur pada strukturnya.",
+
+    physicalInterpretation: "Asal-usul motif pada permukaan Void Talisman belum diketahui. Klan Renauld menduga kertas tersebut merupakan fenomena alami yang terbentuk dari sobekan realitas. Yorick Fenn mengajukan kemungkinan bahwa bentuk kertasnya memang alami, tetapi motif sungai-hujan dan bulan sabit sengaja dibuat oleh tangan yang tidak diketahui untuk menstabilkan serta mengarahkan kekuatannya. The Sage tidak mengizinkan pemeriksaan lebih dekat, sehingga teori tersebut belum dapat diuji.",
+
+    gradeReason: "S — kombinasi teleportasi, penetralan serangan fisik, dan penyimpanan dimensi menjadikannya salah satu artefak paling serbaguna yang tercatat. Ketiganya berasal dari prinsip yang sama: memindahkan sesuatu keluar dari ruang realitas dan memasukkannya ke dalam void. Void Talisman tidak mencapai S+/SSS karena kerentanannya terhadap serangan spiritual, risiko fatal akibat penyalahgunaan, gangguan entitas penghuni void, dan tekanan terhadap kondisi jiwa pengguna membatasi pemakaiannya tanpa disiplin tinggi.",
+
+    threatReason: "B+ — tidak ofensif secara langsung, tetapi mobilitas instan dan kemampuan menghindari serangan fisik membuat pemiliknya sangat sulit dilacak atau dijebak. Nilai ancamannya terutama berasal dari keunggulan posisi dan kemampuan logistik. Penilaian ini hanya mencakup kemampuan langsung artefak, bukan seluruh konsekuensi politik, ekonomi, dan militer dari kepemilikannya.",
+
+    rarityReason: "★★★★★ — Void Talisman diduga bukan buatan manusia, melainkan terbentuk secara alami dari celah antara realitas dan void. Bintang penuh diberikan bukan semata karena jumlahnya yang sangat terbatas, tetapi karena asal-usul dan mekanismenya tidak dapat direplikasi. Tidak ada artefak lain yang tercatat memiliki kedua karakteristik tersebut.",
+
+    controlReason: "Sulit Dikendalikan — pengguna harus menjaga durasi keberadaan di dalam void dengan sangat disiplin. Waktu di dalamnya tidak berjalan secara stabil, sementara entitas penghuni dapat mengganggu perjalanan. Kesalahan dalam memperkirakan waktu atau memahami kondisi void dapat berakhir fatal. Banyak pemilik masa lalu mengalami nasib buruk karena gagal memahami batas-batas tersebut.",
+
+    secrecyReason: "Rendah untuk keberadaan dan kepemilikan, tinggi untuk mekanisme — keberadaannya dikenal luas karena reputasi Eksrat dan status The Sage sebagai salah satu orang terkaya di benua. Namun, cara kerja terperinci, batas kemampuan, interaksi dengan entitas penghuni, serta sebagian besar sejarahnya masih berada dalam kendali dan pengetahuan The Sage.",
+
+    legal: "Tidak terdaftar di otoritas mana pun. Namun, kepemilikan The Sage secara de facto diakui luas melalui reputasi dan pengaruh Eksrat.",
+
+    abilities: [
+        "• Memungkinkan pengguna berpindah posisi secara instan melalui ruang di antara realitas dan kehampaan.",
+        "• Menetralkan serangan fisik yang dilemparkan ke arah pengguna dengan mengirimkan objek serangan tersebut ke dalam void.",
+        "• Menyimpan benda di dalam void dan mengambilnya kembali sesuai kehendak pengguna."
+    ],
+
+    abilityDetails: "Perpindahan melalui void bergantung pada gambaran ruang tujuan yang akurat di dalam pikiran pengguna, bukan pada jarak. Semakin kabur gambaran tersebut, semakin besar risiko penyimpangan posisi. Gerbang tidak dapat dibuka di bagian padat suatu benda. Jika titik tujuan tidak memiliki ruang kosong, titik kemunculan akan bergeser menuju ruang kosong terdekat. Karena itu, pengguna berpengalaman biasanya menyiapkan titik pijakan di tempat yang sering dikunjungi.\n\nPelintasan oleh orang yang bukan pemilik dan pengangkutan makhluk hidup belum terdokumentasi dengan jelas. Tidak ada catatan keberhasilan menyimpan makhluk hidup sebagai muatan. Hal tersebut tetap menjadi salah satu aspek yang paling dirahasiakan The Sage.\n\nPenyimpanan memiliki tiga aspek yang tidak selalu setara: volume ruang yang dapat ditampung, massa yang dapat dipindahkan dalam satu proses, dan stabilitas benda selama berada di void. Volume besar mungkin dapat ditampung, tetapi massa besar membutuhkan konsentrasi serta waktu lebih lama. Pemindahan persediaan logistik perang sebuah kota yang terkepung dalam satu malam menjadi pencapaian luar biasa karena batas tersebut.\n\nSetiap pembukaan gerbang void berpotensi meninggalkan residu tipis di lokasi, seperti penurunan suhu sesaat, hilangnya suara selama beberapa detik, retakan tipis yang memudar perlahan, atau bayangan yang bergerak sedikit terlambat. Peneliti menggunakan gejala tersebut untuk mengenali bekas penggunaan.\n\nVoid merupakan ruang gelap dan sunyi total. Tidak ada suara yang dapat terbentuk di dalamnya, dan teriakan hanya menghasilkan getaran tanpa gema. Retakan kecil tak beraturan di seluruh penjuru memancarkan cahaya putih, emas, merah, dan biru dengan intensitas yang terus berubah. Kabut kadang bergerak di bagian atas tanpa arah angin, sementara di bagian bawah terdapat sesuatu yang menyerupai sungai api. Sungai tersebut tidak panas dan tidak membakar benda yang menyentuhnya. Para peneliti belum sepakat apakah fenomena tersebut merupakan bagian alami dari void, kerusakan ruang, atau sesuatu yang lain.",
+
+    weakness: "• Tidak dapat menetralisir serangan yang berdampak secara spiritual maupun efek tak langsung.\n\n• Netralisasi serangan fisik tidak otomatis. Gerbang harus aktif sebelum serangan mengenai pengguna dan hanya berlaku pada objek bermassa yang dapat dikenali, seperti anak panah, pedang, atau peluru. Dampak lingkungan yang sudah terjadi serta serangan berbentuk energi atau fenomena campuran tidak termasuk.\n\n• Waktu di dalam void tidak berjalan dengan laju stabil dan belum dapat diukur secara konsisten. Satu jam di dalam tidak selalu setara dengan satu jam di luar.\n\n• Jika pengguna terlalu lama berada di dalam void, tubuhnya akan hancur dan ditelan void. Belum ada batas durasi aman yang dapat dipastikan, dan kerusakan setelah melewati ambang tertentu tidak dapat dipulihkan.\n\n• Perjalanan melalui void dapat terganggu oleh entitas yang menghuninya.\n\n• Pemakaian berulang dapat mengikis batas emosional antara ketenangan pengguna di dunia nyata dan kesunyian void. Dampaknya dapat berkembang dari ketidaknyamanan terhadap keramaian hingga kesulitan membedakan ingatan dunia nyata dan pengalaman di void. Tidak semua pengguna mengalami seluruh tahapan, dan sebagian bahkan merasa dirinya semakin tenang serta rasional tanpa menyadari perubahan tersebut.",
+
+    activation: "Pengguna memegang Void Talisman dan memusatkan pikiran pada kekosongan sepenuhnya, sambil mempertahankan gambaran jelas mengenai tempat tujuan. Ketika fokus tercapai, gerbang void terbuka dengan sendirinya. Tidak ada ikatan kepemilikan yang tercatat, sehingga secara teori siapa pun dapat menggunakannya. Namun, hanya orang yang telah terbiasa memasuki void yang mampu mengendalikannya dengan baik. Kecocokan individual tersebut belum dapat diukur.",
+
+    compatibility: "• Sangat rentan terhadap artefak yang memanipulasi ruang. Kestabilan gerbang dapat terganggu apabila ruang di sekitarnya sedang dimanipulasi secara paksa.\n\n• Sangat rentan terhadap artefak lain yang berhubungan dengan void. Interaksi dua sumber void dapat mendistorsi ruang yang dilewati pengguna dan berpotensi menyebabkan kecelakaan fatal selama transit.\n\n• Wilayah dengan distorsi spasial berat dapat membuat gerbang tidak stabil.",
+
+    ownership: "The Sage — pendiri organisasi mercenary Eksrat dan tercatat sebagai salah satu dari sepuluh orang terkaya di benua. Cara ia memperoleh Void Talisman belum dapat dipastikan. Belum diketahui apa yang akan terjadi pada artefak tersebut apabila pemiliknya meninggal, apakah ia tetap berada di dunia nyata, dapat diambil siapa pun, atau memilih pemilik berikutnya.",
+
+    market: "Tidak ternilai secara praktis. Belum ada transaksi tercatat sejak Void Talisman berada di tangan The Sage. Nilainya lebih sering diukur melalui kekuatan jaringan logistik Eksrat yang dibangun dengan memanfaatkan kemampuan artefak tersebut daripada harga jual langsung. Bagi pemburu artefak, keluarga yang mencari anggota yang hilang, dan kerajaan yang mencari peninggalan kuno, nilainya melampaui uang.\n\nPenggunaan Void Talisman oleh Eksrat turut menggeser jalur perdagangan lama yang bergantung pada kapal dan karavan. Beberapa pelabuhan transit kehilangan kepentingan ekonominya, sementara kerajaan tertentu melarang aktivitas Eksrat di wilayah mereka. Di sisi lain, muncul industri baru seperti pengamanan kargo, asuransi pengiriman melalui void, pasar gelap penanda lokasi, dan jasa pemeriksaan barang yang pernah disimpan di dalam void.",
+
+    research: "Klan Renauld, keluarga kolektor artefak dari Elrandor, menyatakan bahwa Void Talisman terbentuk dari sobekan realitas yang mengeras menjadi bentuk fisik. Menurut mereka, proses tersebut merupakan fenomena alami dan bukan hasil ciptaan siapa pun.\n\nAkademi Elvador membantah teori tersebut. Mereka berpendapat bahwa artefak dengan kompleksitas seperti Void Talisman mustahil terbentuk tanpa kehendak yang mengarahkannya.\n\nYorick Fenn, seorang peneliti independen, mengajukan teori \"cangkang alami, isi buatan\". Menurutnya, lembar kertas tersebut merupakan fenomena alami, sementara motif bulan sabit dan sungai-hujan sengaja diukir oleh tangan yang tidak diketahui untuk menstabilkan serta mengarahkan kekuatannya. Teori ini belum pernah diuji secara terbuka karena The Sage tidak mengizinkan pemeriksaan lebih dekat.\n\nSejumlah mantan kurir Eksrat menyampaikan bahwa entitas di dalam void tampaknya memiliki ketertarikan terhadap benda tertentu. Namun, mereka tidak sepakat apakah ketertarikan itu berhubungan dengan nilai pasar atau nilai personal sebuah benda. Seorang kurir menyatakan entitas lebih sering mengusik cincin kenangan daripada peti berisi emas.\n\nSeorang bangsawan yang pernah menggunakan jasa pengiriman Eksrat mengeluhkan bahwa pusaka keluarganya tiba dalam kondisi sedikit berbeda. Benda tersebut tidak rusak, tetapi terasa lebih dingin daripada benda mati seharusnya. Eksrat tidak memberikan tanggapan resmi.\n\nSebuah insiden internal Eksrat mencatat seorang kurir yang tidak kembali selama tiga hari setelah memasuki void untuk pengiriman singkat. Ketika akhirnya muncul kembali, ia tampak tidak menua dan tidak mengingat apa pun dari waktu yang hilang. The Sage dilaporkan mengunci laporan insiden tersebut secara pribadi. Para peneliti yang membaca salinan ringkasnya tidak sepakat apakah kurir itu mengalami waktu yang lebih singkat atau lebih lama daripada yang terlihat di dunia luar.\n\nSebagian peneliti mempertanyakan apakah void benar-benar hanya ruang penyimpanan. Mereka belum dapat memastikan apakah retakan cahaya, sungai api, dan entitas penghuni merupakan satu fenomena atau beberapa fenomena berbeda. Tidak ada bukti yang dapat memastikan apakah benda yang disimpan benar-benar berada di sana atau diserahkan kepada sesuatu yang tidak diketahui.",
+
     history: [
-      {date:"Zaman purba · Pra-TE", place:"Gua di wilayah Area Terlarang ke-1", title:"Sang Cairan Abadi", text:"Ukiran Balytra menggambarkan raja pertama menemukan cairan perak dalam gua. Asal-usulnya tidak tercatat dan klasifikasinya sebagai salah satu Artefak Pertama masih diperdebatkan."},
-      {date:"Masa Balytra", place:"Istana Balytra", title:"Pusaka para raja", text:"Nyx diwariskan antargenerasi. Raja terakhir menggunakannya berulang kali; ukiran dinding mencatat pemberontakan dan nama-nama budak yang dihukum."},
-      {date:"Pra-TE akhir – ± 1.700 TE", place:"Tidak diketahui", title:"Berabad-abad tanpa jejak", text:"Setelah runtuhnya Balytra, Nyx hilang dari catatan. Pantangan dusun dan kisah pedagang cairan perak tidak dapat diverifikasi."},
-      {date:"± 1.730-an–1.780-an TE", place:"Pelabuhan dan rumah lelang", title:"Pandora dan The Collector", text:"Pandora menggunakan Nyx dalam perseteruan panjang dengan The Collector. Kemampuannya meniadakan konsekuensi artefak lain mengubah keseimbangan setiap konfrontasi."},
-      {date:"1.800 TE · Masa kini", place:"Benua Barat", title:"Bersekutu dan berseberangan", text:"Nyx masih bersama Pandora. Kelompoknya dilaporkan bersekutu dengan Blood Demonic untuk menantang kekuasaan Vaughn di Poison Starlight."}
+        {
+            date: "Zaman Purba · Pra-TE",
+            place: "Titik tak dikenal dekat perairan yang kelak menjadi pesisir Elvador, Benua Tengah",
+            title: "Artefak yang terbentuk",
+            text: "Void Talisman tidak memiliki titik penciptaan yang dapat diverifikasi. Ia termasuk dalam kelompok 74 Artefak Pertama, yaitu artefak yang diyakini telah ada sebelum catatan sejarah manusia dimulai. Berbeda dari sebagian besar artefak lain, Void Talisman diduga bukan dibuat, melainkan terbentuk secara alami dari celah antara realitas dan void. Pemeriksaan arkeologis tidak menemukan tanda tempaan, jahitan material, maupun proses manufaktur pada strukturnya."
+        },
+        {
+            date: "± 600 TE",
+            place: "Dusun nelayan tak bernama di pesisir Elvador, Benua Tengah",
+            title: "Legenda pesisir",
+            text: "Legenda tertua tentang Void Talisman berkembang di kalangan nelayan pesisir. Anak-anak diperingatkan agar tidak mendekati retakan bercahaya yang terkadang muncul di permukaan laut pada malam tanpa bulan. Retakan itu dipercaya sebagai tanda bahwa void sedang bernapas dan siapa pun yang terlalu dekat tidak akan terlihat lagi. Walaupun sebagian besar sejarawan menganggapnya cerita rakyat, catatan pelabuhan tua mencatat hilangnya sejumlah nelayan pada malam-malam tersebut. Kaelvorn dan Sytherra kemudian menjadi dua kerajaan pertama yang mencatat keberadaannya secara lebih formal."
+        },
+        {
+            date: "1.200–1.220 TE",
+            place: "Perbatasan Kaelvorn–Sytherra, wilayah yang kini menjadi jalur dagang antara Elrandor dan Avrence",
+            title: "Perang Retak",
+            text: "Kaelvorn dan Sytherra memperebutkan Void Talisman dalam konflik yang berlangsung hampir dua dekade. Kemampuan berpindah melalui void membuat pasukan dapat muncul di belakang garis pertahanan dan menjatuhkan benteng yang dianggap tak tertembus. Perang tidak berakhir cepat karena artefak tidak dapat digunakan terus-menerus, berpindah tangan beberapa kali, dan kedua pihak mengembangkan cara mengganggu perjalanan void. Menjelang akhir konflik, kerusakan ruang akibat penggunaan berulang membuat kedua kerajaan semakin takut menggunakannya. Perang ini mengubah cara kerajaan membangun pertahanan, termasuk lorong pelarian bawah tanah dan fasilitas militer yang tersebar."
+        },
+        {
+            date: "± 1.220–1.230 TE",
+            place: "Bekas wilayah inti Kaelvorn, kini kawasan terlantar di pinggiran Avrence",
+            title: "Dataran Retak",
+            text: "Setelah kehancuran besar, para pemimpin yang tersisa sepakat mengubur Void Talisman di wilayah netral. Kesepakatan itu dilanggar kurang dari satu dekade kemudian ketika seorang penguasa yang diduga berasal dari Sytherra menggali artefak tersebut secara diam-diam. Penggunaan void secara berlebihan di wilayah yang sama memicu kerusakan struktur ruang dan kehancuran wilayah inti Kaelvorn. Jalan berubah panjang secara tidak konsisten, rumah-rumah berpindah letak, dan retakan bercahaya menetap di tanah. Kawasan itu kemudian dikenal sebagai Dataran Retak. Sytherra sendiri terpecah kurang dari satu generasi setelah kemenangan yang dibayar terlalu mahal."
+        },
+        {
+            date: "± 1.230–1.500 TE",
+            place: "Tidak diketahui",
+            title: "Hilang dari catatan",
+            text: "Void Talisman terputus dari catatan sejarah selama hampir tiga abad. Tidak ada sumber yang menjelaskan keberadaannya. Beberapa jejak yang mungkin berkaitan meliputi lukisan tua yang menggambarkan kertas hitam bermotif perak, catatan pengadilan mengenai barang berharga yang hilang dari ruang terkunci, dan legenda seorang pria yang melewati tembok tanpa membuka pintu. Tidak satu pun dapat dipastikan sebagai bukti keberadaan artefak."
+        },
+        {
+            date: "1.500 TE",
+            place: "Kuil kecil tak bernama di pegunungan barat Brenhall, Benua Tengah",
+            title: "Pendeta pengembara",
+            text: "Void Talisman muncul kembali di tangan seorang pendeta pengembara dari kuil terpencil di pegunungan barat Brenhall. Berbeda dari para pemilik sebelumnya, ia tidak menggunakannya untuk perang atau kekuasaan. Ia mengunjungi tempat-tempat yang terlupakan, termasuk Dataran Retak, untuk memberi penghormatan kepada korban Perang Retak yang tidak pernah menerima upacara pemakaman layak."
+        },
+        {
+            date: "1.500–1.540 TE",
+            place: "Tersebar di Benua Tengah dan sesekali menyeberang ke Benua Barat",
+            title: "Empat puluh tahun tanpa konflik",
+            text: "Selama empat puluh tahun kepemilikannya, tidak tercatat konflik yang melibatkan Void Talisman. Sang pendeta menggunakan artefak tersebut untuk mengumpulkan nama-nama korban perang yang hilang dan mengantarkan surat terakhir mereka kepada keluarga, terkadang puluhan tahun setelah kematian mereka. Jejak terakhirnya tercatat di pegunungan barat Brenhall sekitar 1.540 TE. Setelah itu, Void Talisman kembali menghilang dari catatan selama beberapa generasi."
+        },
+        {
+            date: "± 1.770-an TE",
+            place: "Niverra, Benua Tengah",
+            title: "The Sage memperoleh Void Talisman",
+            text: "Void Talisman akhirnya jatuh ke tangan seseorang yang dikenal sebagai The Sage. Cara ia memperolehnya tidak pasti. Satu versi menyebut ia membelinya di lelang gelap sebagai kertas hitam bergambar tanpa label artefak, sementara versi lain menyebut ia telah mengetahui keberadaannya dan mengirim orang untuk mencarinya selama bertahun-tahun. The Sage dikenal memiliki ketertarikan mendalam terhadap artefak manipulasi elemen serta perpindahan jiwa dan raga. Ia tampak seperti pria muda meskipun telah berusia 87 tahun pada periode tersebut."
+        },
+        {
+            date: "± 1.770-an TE",
+            place: "Ruang bawah tanah milik The Sage, Niverra",
+            title: "Eksperimen yang gagal",
+            text: "Sebelum memahami sepenuhnya cara mengendalikan void, The Sage kehilangan tiga murid terbaiknya dalam sebuah eksperimen untuk menguji batas waktu aman di dalam void. Ketiganya masuk bersamaan agar dapat saling mengamati. The Sage mengira waktu di dalam void berjalan sama bagi setiap orang dan menutup gerbang berdasarkan perhitungannya sendiri. Tidak satu pun dari mereka kembali. Insiden tersebut membuatnya berhenti bekerja selama hampir setahun dan mengubah pendekatannya menjadi jauh lebih berhati-hati. Sejak itu, ia tidak lagi mengizinkan siapa pun memasuki void bersamanya dalam eksperimen."
+        },
+        {
+            date: "1.800 TE · Masa Kini",
+            place: "Niverra, Benua Tengah, markas Eksrat",
+            title: "Eksrat dan kekuatan logistik void",
+            text: "The Sage menggunakan pengetahuannya untuk mendirikan Eksrat, organisasi mercenary yang juga beroperasi sebagai perusahaan logistik. Pengiriman rutin dilakukan kurir terlatih melalui gerbang yang dibuka The Sage, sedangkan pengiriman besar ditangani langsung olehnya. Salah satu pencapaian yang paling dikenal adalah pemindahan seluruh persediaan logistik perang sebuah kota yang terkepung dalam satu malam. Eksrat mengubah jalur perdagangan lintas wilayah, melemahkan sejumlah pelabuhan transit lama, dan memunculkan industri baru seperti asuransi pengiriman void serta pengamanan kargo. The Sage kini tercatat sebagai salah satu dari sepuluh orang terkaya di benua."
+        }
     ]
-  },
-  {
-    name: "Void Talisman", id: "QT-0642", grade: "S", threat: "B+", rarity: 5, control: "Sulit Dikendalikan", secrecy: "Rendah untuk keberadaan · tinggi untuk mekanisme", owner: "The Sage", completion: 70, type: "Ruang & transit", symbol: "▱", tone: "violet",
-    description: "Selembar kertas hitam bermotif tinta merah dan perak yang membuka jalan menuju ruang di antara realitas dan kehampaan.",
-    abilities: ["Berpindah instan melalui void.", "Mengirim serangan fisik berbentuk objek ke dalam void.", "Menyimpan benda di dalam void dan mengambilnya kembali."],
-    physical: "Kertas hitam persegi panjang berukuran 12 × 7 cm dan tebal 1 mm. Satu sisi bermotif sungai dan hujan dengan tinta merah, sisi lain bermotif bulan sabit perak.",
-    weakness: "Serangan spiritual, efek tak langsung, dan fenomena energi tidak dapat dinetralisir. Terlalu lama di void dapat menghancurkan tubuh; waktu di dalam tak stabil dan entitas penghuni dapat mengganggu. Pemakaian berulang mengikis batas emosional pengguna dengan kesunyian void.",
-    activation: "Pegang talisman, fokus pada kekosongan, dan pertahankan gambaran jelas tempat tujuan.",
-    compatibility: "Rentan terhadap manipulasi ruang, artefak void lain, dan wilayah dengan distorsi spasial berat.",
-    legal: "Tidak terdaftar; kepemilikan The Sage diakui secara de facto.", market: "Tak ternilai secara praktis. Nilainya diukur lewat kekuatan jaringan logistik Eksrat.",
-    research: "Klan Renauld menyebutnya sobekan realitas yang terbentuk alami; Akademi Elvador berpendapat kompleksitasnya memerlukan kehendak pencipta. Yorick Fenn mengusulkan “cangkang alami, isi buatan”.",
-    history: [
-      {date:"Zaman purba · Pra-TE", place:"Titik tak dikenal dekat pesisir Elvador", title:"Artefak yang terbentuk", text:"Diyakini muncul alami dari celah antara realitas dan void, tanpa jejak tempaan atau manufaktur."},
-      {date:"1.200–1.230 TE", place:"Kaelvorn–Sytherra", title:"Perang Retak", text:"Dua kerajaan memperebutkan talisman selama perang hampir dua dekade. Penggunaan berulang merusak ruang dan mengubah wilayah menjadi Dataran Retak."},
-      {date:"1.230–1.500 TE", place:"Tidak diketahui", title:"Hilang dari catatan", text:"Hampir tiga abad tanpa sumber pasti. Lukisan, catatan pengadilan, dan legenda pria yang melewati tembok menjadi satu-satunya jejak."},
-      {date:"1.500–1.540 TE", place:"Pegunungan barat Brenhall", title:"Pendeta pengembara", text:"Seorang pendeta menggunakannya untuk mengunjungi tempat-tempat yang terlupakan dan mengantarkan pesan terakhir korban perang kepada keluarga mereka."},
-      {date:"± 1.770-an–1.800 TE", place:"Niverra", title:"The Sage dan Eksrat", text:"The Sage menguasainya dan membangun Eksrat, perusahaan logistik dan tentara bayaran yang mengirimkan muatan melalui void."}
-    ]
-  },
+},
+
   {
     name: "Liber Mortis", id: "GP-0285", grade: "S+", threat: "S", rarity: 5, control: "Sulit Dikendalikan", secrecy: "Sangat rahasia", owner: "Cassius Marcello", completion: 55, type: "Waktu & eksistensi", symbol: "✝", tone: "plum",
     description: "Buku terlarang yang membaca batas eksistensi dan dapat memindahkan seluruh sisa waktu target kepada penulisnya.",
